@@ -37,12 +37,12 @@ public class project {
 		            case 2:
 		             
 		                System.out.println("Selected Bike:  PLUSER (NS 160)");
-		                break;
+		                
 
 		            case 3:
 		               
 		                System.out.println("Selected Bike: Yamaha FZ");
-		                break;
+		                
 
 		            case 4:
 		               
